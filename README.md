@@ -27,8 +27,5 @@ Project ini dibuat sebagai tes seleksi technical. Spesifikasi:
   - POST /api/login
   - protected routes: /api/products, /api/locations, /api/product-locations, /api/mutations
 
-Link Postman (publish): <TARUH_LINK_POSTMAN_DI_SINI>
-
-## Cara kirim ke recruiter
-- Upload repository ke GitHub
-- Kirim link repo ke info@id-grow.com
+##  link Postman (publish)
+https://www.postman.com/cryosat-pilot-49510057/inventory/collection/rfdus8z/laravel-inventory-api?action=share&creator=37718176
